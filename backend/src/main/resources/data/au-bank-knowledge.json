@@ -1,0 +1,200 @@
+[
+  {
+    "id": "au-digital-savings",
+    "title": "AU Digital Savings Account",
+    "category": "Savings Accounts",
+    "url": "https://www.aubank.in/personal-banking/savings-account/au-digital-savings-account",
+    "keywords": [
+      "digital savings account",
+      "zero balance",
+      "savings account",
+      "video kyc",
+      "monthly interest",
+      "open account online",
+      "aadhaar",
+      "pan"
+    ],
+    "content": "AU Digital Savings Account can be opened online through a paperless Video KYC process using Aadhaar and PAN. It offers monthly interest payout on savings balances, complimentary virtual debit card access, and 24x7 digital banking via the AU 0101 app and NetBanking. Specific interest rate slabs and minimum balance rules depend on the latest AU Small Finance Bank schedule of charges published on the official website."
+  },
+  {
+    "id": "au-royale-savings",
+    "title": "AU Royale Savings Account",
+    "category": "Savings Accounts",
+    "url": "https://www.aubank.in/personal-banking/savings-account/au-royale-savings-account",
+    "keywords": [
+      "royale",
+      "royale savings",
+      "premium savings",
+      "relationship manager",
+      "lounge access",
+      "family banking",
+      "locker discount"
+    ],
+    "content": "AU Royale Savings Account is a premium savings program offering a dedicated relationship manager, family banking benefits, preferential pricing on select banking services, complimentary airport lounge access on eligible debit cards, and locker rental discounts as per program terms. Eligibility and average monthly balance criteria are detailed on the official AU Royale page."
+  },
+  {
+    "id": "au-fixed-deposit",
+    "title": "AU Fixed Deposit (FD)",
+    "category": "Deposits",
+    "url": "https://www.aubank.in/personal-banking/deposits/fixed-deposit",
+    "keywords": [
+      "fixed deposit",
+      "fd",
+      "term deposit",
+      "senior citizen fd",
+      "tenure",
+      "premature withdrawal",
+      "fd interest",
+      "tax saver fd"
+    ],
+    "content": "AU Small Finance Bank offers Fixed Deposits with flexible tenures ranging from 7 days to 10 years, with monthly, quarterly, or cumulative payout options. Senior citizens are eligible for additional interest benefits over standard card rates. Customers can book FDs digitally through AU 0101 App or NetBanking. Exact prevailing FD interest rates and premature withdrawal penalties are published in the official AU Bank FD rate card."
+  },
+  {
+    "id": "au-recurring-deposit",
+    "title": "AU Recurring Deposit (RD)",
+    "category": "Deposits",
+    "url": "https://www.aubank.in/personal-banking/deposits/recurring-deposit",
+    "keywords": [
+      "recurring deposit",
+      "rd",
+      "monthly savings",
+      "rd tenure",
+      "auto debit",
+      "installment"
+    ],
+    "content": "AU Recurring Deposit allows customers to build savings through fixed monthly installments over chosen tenures, with standing instruction auto-debit from a linked AU Savings Account. Senior citizen additional rate benefits apply as per bank policy. Customers can open and manage RDs via AU 0101 Mobile Banking, NetBanking, or by visiting a branch."
+  },
+  {
+    "id": "au-lit-credit-card",
+    "title": "AU LIT Credit Card",
+    "category": "Credit Cards",
+    "url": "https://www.aubank.in/personal-banking/credit-cards/lit-credit-card",
+    "keywords": [
+      "lit credit card",
+      "credit card",
+      "customizable card",
+      "cashback",
+      "reward points",
+      "lounge",
+      "fuel surcharge"
+    ],
+    "content": "AU LIT (Live It Today) Credit Card is a customizable credit card where cardholders can turn features on or off for 90-day periods via the AU 0101 app, such as accelerated reward points, cashback on categories, airport lounge access, or milestone benefits. Base card issuance has no joining fee, while optional paid feature packs carry transparent fees shown inside the AU 0101 app."
+  },
+  {
+    "id": "au-zenith-plus-credit-card",
+    "title": "AU Zenith+ Credit Card",
+    "category": "Credit Cards",
+    "url": "https://www.aubank.in/personal-banking/credit-cards/zenith-plus-credit-card",
+    "keywords": [
+      "zenith",
+      "zenith+",
+      "metal credit card",
+      "premium credit card",
+      "forex markup",
+      "international lounge",
+      "golf"
+    ],
+    "content": "AU Zenith+ is a super-premium metal credit card offering low foreign currency markup, domestic and international airport lounge access, complimentary golf sessions, dining privileges, and reward points on travel and international spends. Joining and annual fee waiver milestones are specified in the official Zenith+ Most Important Terms and Conditions (MITC)."
+  },
+  {
+    "id": "au-0101-mobile-banking-upi",
+    "title": "AU 0101 Mobile Banking & UPI",
+    "category": "Digital Banking",
+    "url": "https://www.aubank.in/personal-banking/digital-banking/au-0101-app",
+    "keywords": [
+      "au 0101",
+      "mobile banking",
+      "upi",
+      "neft",
+      "rtgs",
+      "imps",
+      "fund transfer",
+      "netbanking",
+      "bill payment"
+    ],
+    "content": "AU 0101 is the official mobile banking and NetBanking platform of AU Small Finance Bank. Customers can register using their Customer ID or debit card details to access UPI payments, IMPS, NEFT, RTGS fund transfers, bill payments, FD/RD booking, debit/credit card controls, and cheque book requests. UPI transactions follow NPCI daily transaction and per-transfer limits."
+  },
+  {
+    "id": "au-personal-loan",
+    "title": "AU Personal Loan",
+    "category": "Loans",
+    "url": "https://www.aubank.in/personal-banking/loans/personal-loan",
+    "keywords": [
+      "personal loan",
+      "instant loan",
+      "loan eligibility",
+      "emi",
+      "salaried",
+      "self employed",
+      "loan documents"
+    ],
+    "content": "AU Small Finance Bank provides Personal Loans for salaried and eligible individuals with flexible repayment tenures and digital application tracking. Standard documentation includes identity proof, address proof, income proof such as salary slips or bank statements, and PAN. Interest rates, processing fees, and maximum loan amounts depend on credit assessment and prevailing bank terms."
+  },
+  {
+    "id": "au-home-loan",
+    "title": "AU Home Loan",
+    "category": "Loans",
+    "url": "https://www.aubank.in/personal-banking/loans/home-loan",
+    "keywords": [
+      "home loan",
+      "housing loan",
+      "property loan",
+      "balance transfer",
+      "home extension",
+      "mortgage"
+    ],
+    "content": "AU Home Loan supports home purchase, home construction, home extension/renovation, and balance transfer from other lenders. Both salaried and self-employed applicants can apply. Loan-to-value ratios, tenure, and interest rates are governed by property valuation, income eligibility, and AU Small Finance Bank credit policies."
+  },
+  {
+    "id": "au-debit-card-controls",
+    "title": "AU Debit Card Services & Card Blocking",
+    "category": "Cards & Security",
+    "url": "https://www.aubank.in/personal-banking/cards/debit-cards",
+    "keywords": [
+      "debit card",
+      "block card",
+      "lost card",
+      "stolen card",
+      "atm limit",
+      "pos limit",
+      "pin reset",
+      "international usage"
+    ],
+    "content": "Customers can manage AU Debit Card limits (ATM, POS, e-commerce, contactless, and international usage), generate or reset their debit card PIN, or temporarily freeze/permanently block a lost or stolen card instantly through the AU 0101 app, NetBanking, or by calling AU Customer Care. Never share your debit card PIN or CVV with anyone."
+  },
+  {
+    "id": "au-customer-care-grievance",
+    "title": "AU Customer Care & Grievance Redressal",
+    "category": "Customer Support",
+    "url": "https://www.aubank.in/contact-us",
+    "keywords": [
+      "customer care",
+      "helpline",
+      "toll free",
+      "complaint",
+      "grievance",
+      "support",
+      "contact us",
+      "branch locator"
+    ],
+    "content": "For account queries, card blocking, or service requests, customers can reach AU Small Finance Bank 24x7 Customer Care at 1800 1200 1200 (toll-free), email customercare@aubank.in, or raise a ticket via the AU 0101 app. Unresolved complaints can be escalated to the Principal Nodal Officer through the official Grievance Redressal mechanism listed on aubank.in."
+  },
+  {
+    "id": "au-safe-banking-fraud-awareness",
+    "title": "AU Safe Banking & Fraud Awareness",
+    "category": "Security",
+    "url": "https://www.aubank.in/safe-banking",
+    "keywords": [
+      "fraud",
+      "scam",
+      "otp",
+      "pin",
+      "cvv",
+      "password",
+      "phishing",
+      "cyber fraud",
+      "unauthorized transaction"
+    ],
+    "content": "AU Small Finance Bank never asks customers for OTP, ATM/Debit/Credit Card PIN, CVV, NetBanking passwords, or MPIN over phone calls, SMS, WhatsApp, or email. If you suspect an unauthorized transaction or phishing attempt, immediately block your card/account access via AU 0101 or call 1800 1200 1200, and report cyber fraud on the national helpline 1930 or cybercrime.gov.in."
+  }
+]
