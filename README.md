@@ -164,7 +164,7 @@ Open `http://localhost:5173` in your browser. Vite automatically proxies `/api/*
 |---|---|---|
 | `GEMINI_API_KEY` | *(required)* | Google Gemini API key (never commit or hardcode) |
 | `GEMINI_MODEL` | `gemini-2.5-flash` | Gemini model ID used by Spring AI |
-| `SERVER_PORT` | `8080` | Spring Boot HTTP port |
+| `SERVER_PORT` | `8082` | Spring Boot HTTP port |
 | `CORS_ALLOWED_ORIGINS` | `http://localhost:5173,http://127.0.0.1:5173` | Comma-separated allowed CORS origins |
 | `VITE_API_BASE_URL` | `""` (uses Vite proxy) | Optional backend base URL for frontend builds |
 
