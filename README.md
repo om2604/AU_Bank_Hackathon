@@ -145,7 +145,7 @@ cd backend
 $env:GEMINI_API_KEY="your-gemini-api-key"
 .\mvnw.cmd spring-boot:run
 ```
-The backend starts on `http://localhost:8080`.
+The backend starts on `http://localhost:8082`.
 
 ### 3. Start the Frontend
 Open a second terminal:
@@ -154,7 +154,7 @@ cd frontend
 npm install
 npm run dev
 ```
-Open `http://localhost:5173` in your browser. Vite automatically proxies `/api/*` requests to `http://localhost:8080`.
+Open `http://localhost:5173` in your browser. Vite automatically proxies `/api/*` requests to `http://localhost:8082`.
 
 ---
 
